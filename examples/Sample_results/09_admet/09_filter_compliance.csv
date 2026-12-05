@@ -1,0 +1,8 @@
+filter,n_true,percent
+Lipinski_Pass,47,100.0
+Veber_Pass,43,91.5
+Egan_Pass,44,93.6
+Ghose_Pass,40,85.1
+Any_Toxicophore,19,40.4
+PAINS_Flag,1,2.1
+Brenk_Flag,17,36.2
